@@ -14,13 +14,3 @@ Custom scales :
         ledc_DIM_GREEN,                         // OCTATONIC2
         ledc_FULLRED,                           // LYDIAN
         ledc_DIM_RED                            // MIXOLYDIAN
-
-Stereo image : 
-
-        
-        Channel A is panned 90% left and 10% right
-        Channel B is panned 75% left and 25% right
-        Channel C is panned 60% left and 40% right
-        Channel D is panned 40% left and 60% right
-        Channel E is panned 25% left and 75% right
-        Channel F is panned 10% left and 90% right
