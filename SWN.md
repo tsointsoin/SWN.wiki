@@ -1,4 +1,4 @@
-Preview of all LFO shapes, each line is a bank.
+Preview of all LFO shapes, each line is a bank (right-click + "open image in new tab" for full resolution).
 
 ![](https://raw.githubusercontent.com/tsointsoin/SWN/master/calc/wavecalc/LFO_shapes.png)
 
